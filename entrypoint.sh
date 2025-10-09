@@ -13,6 +13,7 @@ rm source/diary/*/*-secret*
 
 echo 'Building site...'
 bundle exec middleman build
+npm install pagefind
 
 echo 'Publishing site...'
 cd ${INPUT_BUILD_LOCATION}
