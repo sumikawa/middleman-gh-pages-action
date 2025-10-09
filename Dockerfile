@@ -13,7 +13,7 @@ LABEL "com.github.actions.color"="orange"
 LABEL "repository"="http://github.com/sumikawa/middleman-gh-pages-action"
 
 RUN apt-get update; \
-  apt-get install -y --no-install-recommends nodejs
+  apt-get install -y --no-install-recommends nodejs npm
 
 ADD entrypoint.sh /entrypoint.sh
 
