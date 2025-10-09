@@ -14,6 +14,7 @@ rm source/diary/*/*-secret*
 echo 'Building site...'
 bundle exec middleman build
 npm install pagefind
+npx pagefind --source build
 
 echo 'Publishing site...'
 cd ${INPUT_BUILD_LOCATION}
