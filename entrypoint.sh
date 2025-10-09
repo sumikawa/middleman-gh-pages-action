@@ -13,6 +13,8 @@ rm source/diary/*/*-secret*
 
 echo 'Building site...'
 bundle exec middleman build
+
+echo 'Building index...'
 npm install pagefind
 npx pagefind --source build
 
