@@ -16,7 +16,7 @@ bundle exec middleman build
 
 echo 'Building index...'
 npm install pagefind
-npx pagefind --source build
+npx pagefind --source build --glob 'diary/*/*/*.html'
 
 echo 'Publishing site...'
 cd ${INPUT_BUILD_LOCATION}
