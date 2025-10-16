@@ -12,7 +12,7 @@ echo 'Remove secret pages temporary'
 rm source/diary/*/*-secret*
 
 echo 'Building site...'
-bundle exec middleman build
+bundle exec middleman build --verbose
 
 echo 'Building index...'
 npm install pagefind
