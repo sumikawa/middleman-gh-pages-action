@@ -9,6 +9,9 @@ bundle install
 bundle list | grep "middleman ("
 
 echo 'Building site...'
+if [ -n "${INPUT_SECRET_PAGE_PASSWORD}" ]; then
+  export SECRET_PAGE_PASSWORD="${INPUT_SECRET_PAGE_PASSWORD}"
+fi
 bundle exec middleman build --verbose
 
 echo 'Building index...'
