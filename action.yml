@@ -32,3 +32,6 @@ inputs:
   GITHUB_TOKEN:
     description: 'Token for the repo. Can be passed in using $\{{ secrets.GITHUB_TOKEN }}'
     required: true
+  SECRET_PAGE_PASSWORD:
+    description: 'Password used to encrypt secret-tagged pages'
+    required: false
