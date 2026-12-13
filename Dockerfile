@@ -1,4 +1,4 @@
-FROM ruby:3.2
+FROM ruby:3.4
 ENV RUBYGEMS_VERSION=2.7.0
 # Set default locale for the environment
 ENV LC_ALL C.UTF-8
